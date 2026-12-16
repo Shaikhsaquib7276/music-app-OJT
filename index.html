@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Afterglow | Music</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main>
+<header><b><svg width="36" height="32" stroke="var(--accent)" stroke-linecap="round" stroke-width="4"><path d="M3 13v6m7-12v18m7-22v26m7-19v12m7-9v6"/></svg> Afterglow</b><span>STUDIO MIX / 01</span></header>
+<div class="deck">
+<section>
+<img id="cover" alt="">
+<h1></h1><span id="artist"></span>
+<input type="range" id="seek" min="0" max="100" step=".1" value="0" aria-label="Seek">
+<div class="times"><span id="time">0:00</span><span id="duration"></span></div>
+<div class="controls">
+<button id="shuffle" aria-label="Shuffle" aria-pressed="false"></button>
+<button id="prev" aria-label="Previous"></button>
+<button id="play" aria-label="Play"></button>
+<button id="next" aria-label="Next"></button>
+<button id="repeat" aria-label="Repeat track" aria-pressed="false"></button>
+</div>
+<div class="volume"><button id="mute" aria-label="Mute"></button><input id="volume" aria-label="Volume" type="range" value="75"></div>
+</section>
+<aside><div class="top"><h2>Play queue</h2><span>4 tracks</span></div>
+<div id="queue"></div>
+<label>Autoplay next track <input type="checkbox" checked id="auto"></label>
+<p role="alert"></p></aside></div>
+<audio preload="metadata"></audio>
+</main></body></html>
